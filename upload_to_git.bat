@@ -58,7 +58,7 @@ echo.
 
 :: 推送到远程仓库
 echo 正在推送到 GitHub...
-git push -u origin main
+git push origin master:main
 
 if errorlevel 1 (
     echo.
