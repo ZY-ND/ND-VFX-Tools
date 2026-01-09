@@ -1,0 +1,5 @@
+*.meta
+VFX Test/
+VFXLibraryCache.asset
+.DS_Store
+Thumbs.db
